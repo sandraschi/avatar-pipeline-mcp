@@ -6,3 +6,7 @@ mcpb/src/
 
 # added by wip-sweep v1 2026-10-13: generated dirs
 __pycache__/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
